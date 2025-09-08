@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/Ritikkumar8617/real-time-news-app.git/static/css/main.f855e6bc.css",
+    "main.js": "/Ritikkumar8617/real-time-news-app.git/static/js/main.30812e2c.js",
+    "static/js/453.5eb552f5.chunk.js": "/Ritikkumar8617/real-time-news-app.git/static/js/453.5eb552f5.chunk.js",
+    "static/media/loading.gif": "/Ritikkumar8617/real-time-news-app.git/static/media/loading.fb16b6d103783d7b307b.gif",
+    "index.html": "/Ritikkumar8617/real-time-news-app.git/index.html",
+    "main.f855e6bc.css.map": "/Ritikkumar8617/real-time-news-app.git/static/css/main.f855e6bc.css.map",
+    "main.30812e2c.js.map": "/Ritikkumar8617/real-time-news-app.git/static/js/main.30812e2c.js.map",
+    "453.5eb552f5.chunk.js.map": "/Ritikkumar8617/real-time-news-app.git/static/js/453.5eb552f5.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f855e6bc.css",
+    "static/js/main.30812e2c.js"
+  ]
+}
